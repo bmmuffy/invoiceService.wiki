@@ -33,6 +33,7 @@ Response Body:
 
 *** 
 Postman Screenshot:
+![Postman Image ](https://github.com/bmmuffy/invoiceService/blob/master/get(invoice%20by%20Id).png)
 
 
 
